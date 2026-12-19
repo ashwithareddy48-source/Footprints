@@ -1,0 +1,33 @@
+# Files and directories created by pub
+.dart_tool/
+.packages
+
+# Pubspec overrides
+pubspec_overrides.yaml
+
+# Agents
+.dart_skills/
+.agents/
+.claude/
+.gemini/
+.cursor/
+.vscode/mcp.json
+.codex/
+.mcp.json
+
+# Serverpod Cloud CLI
+.scloud/
+
+
+# Serverpod App Studio: this machine's preview address and screenshots
+.appstudio/preview.json
+.appstudio/screenshots/
+# Serverpod private passwords
+footprints_server/config/passwords.yaml
+
+# Flutter generated files
+**/.dart_tool/
+**/build/
+# Local machine settings
+.appstudio/
+.config/

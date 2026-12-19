@@ -1,0 +1,12 @@
+
+class: Story
+table: stories
+
+fields:
+  placeId: int
+  title: String
+  content: String
+  imageUrl: String?
+  audioUrl: String?
+  source: String
+  isApproved: bool

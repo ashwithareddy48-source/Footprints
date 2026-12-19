@@ -1,0 +1,8 @@
+class: Discovery
+table: discoveries
+
+fields:
+  userId: String
+  placeId: int
+  unlockedAt: DateTime
+  

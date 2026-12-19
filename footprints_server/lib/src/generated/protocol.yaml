@@ -1,0 +1,23 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+discovery:
+  - getDiscoveries:
+  - unlockPlace:
+greeting:
+  - hello:
+place:
+  - getPlaces:
+  - seedPlaces:

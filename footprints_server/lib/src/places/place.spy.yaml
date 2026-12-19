@@ -1,0 +1,12 @@
+
+class: Place
+table: places
+
+fields:
+  name: String
+  description: String
+  category: String
+  latitude: double
+  longitude: double
+  unlockRadius: double
+  imageUrl: String?
